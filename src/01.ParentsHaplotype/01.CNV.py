@@ -36,7 +36,7 @@ for k in range(len(SM_accidlst)):
     # Mode of DP
     chrtmpfiles = []
     for chrom in CHRlis:
-        chrtmpfiles.append(f"tmppath/{chrom}.tmp")
+        chrtmpfiles.append(f"{tmppath}/{chrom}.tmp")
     os.system("cat " + " ".join(chrtmpfiles) + " | sort | uniq -c | sort -rn -k1 > " + tmppath + "/DPvaluecount")
     with open(tmppath + "/DPvaluecount") as f:
         lines = f.readlines()
